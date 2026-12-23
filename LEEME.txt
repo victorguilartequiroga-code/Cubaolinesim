@@ -1,0 +1,17 @@
+SIMCUBA ONLINE
+
+Publicar (computadora con Node.js):
+1. Descomprime la carpeta y abre una terminal dentro de ella.
+2. npx wrangler login
+3. npx wrangler deploy
+4. Comparte el enlace .workers.dev que aparece.
+
+Sin computadora: sube el contenido de la carpeta a un repositorio de GitHub
+y en Cloudflare: Workers y Pages > Crear > Importar repositorio.
+
+Antes de vender: haz tú una compra pequeña de prueba.
+No subas el GENERADOR PRIVADO a ningún sitio.
+
+INSTALAR EL JUEGO (después de publicar)
+Android: abre el enlace en Chrome y toca "Instalar juego".
+iPhone: abre el enlace en Safari > Compartir > Añadir a pantalla de inicio.

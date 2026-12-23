@@ -1,0 +1,24 @@
+SIMCUBA ONLINE - REVISION 1
+
+CAMBIO REALIZADO
+- El servidor WebSocket ahora transmite la lista de jugadores a TODOS los clientes conectados a la sala mundial compartida.
+- Cada jugador recibe las posiciones y apariencias de los demas jugadores, excluyendose a si mismo.
+- Se limpian conexiones antiguas y se validan las coordenadas recibidas.
+- Se conserva una sola sala mundial usando el Durable Object llamado "cuba".
+
+LO QUE TODAVIA DEBE PROBARSE EN CLOUDFLARE
+- Despliegue real del Worker y la migracion SQLite del Durable Object.
+- Entrada simultanea desde dos telefonos y movimiento visible en ambos sentidos.
+- Reconexion al perder la red.
+- Prueba de carga con varios jugadores.
+
+LIMITES DE ESTA REVISION
+- Esta revision completa el envio basico de posiciones y apariencia de personajes.
+- No convierte aun el dinero, inventario, viviendas, trabajos, compras ni vehiculos en datos compartidos/autoritativos.
+- El progreso local del juego sigue guardandose por separado en cada dispositivo.
+- No anunciar el juego como multijugador completo hasta pasar las pruebas online.
+
+PUBLICACION
+- Requiere desplegar el Worker con Wrangler y la configuracion wrangler.toml.
+- No basta con subir solamente public/index.html como sitio estatico.
+- No compartir secretos ni claves privadas en el repositorio.
